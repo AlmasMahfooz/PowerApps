@@ -1,8 +1,10 @@
 
-Contoso Product Choice Lab:
+#### Contoso Product Choice Lab:
 It explains two key Power Apps formulas and use of Choice data type.
-Gallery Items: Filters and searches the Products table using the search box and visibility dropdown, then sorts the results by contoso_name in ascending or descending order.
-Gallery side bar Fill: Changes the bar color based on the selected product visibility—Sky Blue for Invite, Red for Private, and Dark Blue for Public.
+##### Gallery Items:<br> 
+Filters and searches the Products table using the search box and visibility dropdown, then sorts the results by contoso_name in ascending or descending order.<br>
+##### Gallery side bar Fill:<br>
+Changes the bar color based on the selected product visibility—Sky Blue for Invite, Red for Private, and Dark Blue for Public.
 
 
 ![Contoso Product](https://github.com/user-attachments/assets/e7ccbda3-be2f-44e4-9d94-7b797fbba7d8)
