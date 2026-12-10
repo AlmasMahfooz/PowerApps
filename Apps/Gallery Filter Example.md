@@ -13,3 +13,5 @@ Filter
              Rating=varStarRating  Or  Dropdown3.SelectedText.Value="All"   
              
 )
+
+![Uploading image.png…](/Images/filter.gif)
