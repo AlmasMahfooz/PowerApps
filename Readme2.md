@@ -1,2 +1,2 @@
-![Demo Slideshow](path/to/your-demo.gif)
+![Contoso Product](contoso Product Manager 1.gif)
 
