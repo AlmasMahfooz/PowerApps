@@ -1,4 +1,3 @@
-
 #### Contoso Product Choice Lab:
 It explains two key Power Apps formulas and use of Choice data type.
 ##### Gallery Items:<br> 
