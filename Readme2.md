@@ -7,7 +7,7 @@
 ![Contoso Product](https://github.com/user-attachments/assets/a094efb3-ec83-48ed-a781-5509e33eae9d)
 
 <br>
-![Contoso Product](https://github.com/user-attachments/assets/23ed992a-3615-4927-98de-b6f989814708)
+![Contoso Product]()
 
 <br>
 
