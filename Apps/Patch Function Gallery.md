@@ -15,14 +15,10 @@ Set Items property of the gallery as collection collTempUnits2 <br>
 
 <br> ![Uploading image.png…](https://github.com/AlmasMahfooz/PowerApps/blob/main/Images/sharepoint%20Code3.png)
 
+<br>![Uploading image.png…](https://github.com/AlmasMahfooz/PowerApps/blob/main/Images/sharepoint%20Code4.png)
 
-<br>
-![Uploading image.png…](https://github.com/AlmasMahfooz/PowerApps/blob/main/Images/sharepoint%20Code4.png)
+<br>![Uploading image.png…](https://github.com/AlmasMahfooz/PowerApps/blob/main/Images/sharepoint%20Code5.png)
 
-<br>
-![Uploading image.png…](https://github.com/AlmasMahfooz/PowerApps/blob/main/Images/sharepoint%20Code5.png)
-
-<br>
-![Uploading image.png…](https://github.com/AlmasMahfooz/PowerApps/blob/main/Images/sharepoint%20gallery%205.png)
+<br>![Uploading image.png…](https://github.com/AlmasMahfooz/PowerApps/blob/main/Images/sharepoint%20gallery%205.png)
 
 
