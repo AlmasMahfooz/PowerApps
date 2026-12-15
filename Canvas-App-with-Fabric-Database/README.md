@@ -24,7 +24,7 @@
 >h>Below are screen shots.
 >
 
-![Uploading image.png…](https://github.com/AlmasMahfooz/Canvas-App-with-Fabric-Database/blob/main/images/FabricTWO.png)
+![Uploading image.png…](/Images/FabricTWO.png)
 
 
 
