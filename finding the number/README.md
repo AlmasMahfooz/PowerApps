@@ -62,7 +62,7 @@ I used Date difference field to calculate time in millisecond, below lines from 
 ------------------------------------------------------------------------------------------------------------------------------------
 I learn about concurrent() function and used it on the butoon concurrent call.
 
-![Uploading image.png…](https://github.com/AlmasMahfooz/finding-the-number-challenge/blob/main/concurrentButton.png)
+![Uploading image.png…](https://github.com/AlmasMahfooz/PowerApps/blob/main/finding%20the%20number/concurrentButton.png)
 
 The Concurrent() function in Power Fx for Power Apps allows multiple Power Fx functions or formulas to execute simultaneously, rather than sequentially, to
 improve application performance, especially for tasks like loading data or configuration details.
