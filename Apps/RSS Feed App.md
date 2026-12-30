@@ -15,7 +15,8 @@ ClearCollect(
 ![Uploading image.png…](https://github.com/AlmasMahfooz/PowerApps/blob/main/Images/rss2.png)
 
 <br>
-#### Open Link button code
+
+####  Open Link button code
 <br>
 
 ````powerfx
